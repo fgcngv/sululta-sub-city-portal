@@ -59,7 +59,7 @@ const en = {
         " ",
         },
         {
-        name: "Mrs. Wazra Jemal, Deputy Head of Sululta Sub-City Administration",
+        name: "Mr. Abreham Birhanu, Deputy Head of Sululta Sub-City Administration",
         role: "Deputy Head of Administration",
         message:
         "Working together with our community to improve services and create better opportunities for every resident.",
@@ -71,8 +71,8 @@ const en = {
         " ",
         },
         {
-        name: "Mr. Lemesa Beyena, Head of Party Organization, Prosperity Party Branch, Sululta Sub-City",
-        role: "Head of Party Organization, Prosperity Party Branch, Sululta Sub-City",
+        name: "Mr. Tadese Kene'a, Head of  Prosperity Party of Sululta Sub-City",
+        role: "Head of Prosperity Party of Sululta Sub-City",
         message:
         " ",
         },

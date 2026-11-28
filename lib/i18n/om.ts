@@ -61,7 +61,7 @@ const om = {
           " ",
       },
       {
-        name: "Aadde Waaziraa Jamaal I/A Bulchaa Kutaa Magaalaa Sulultaa",
+        name: "Obbo Abrahaam Birhaanuu I/A Bulchaa Kutaa Magaalaa Sulultaa",
         role: "I/A Bulchaa ",
         message:
           "Hawaasa keenya waliin ta’uun tajaajila fooyyessuu fi jiraataa hundaaf carraa fooyya’aa uumuu. ",
@@ -73,7 +73,7 @@ const om = {
           " ",
       },
       {
-        name: "Obbo Lammeessa Bayyanaa I/G Ijaarsa Paartii Badhaadhinaa Damee KMSulultaa",
+        name: "Obbo Taaddesee Qana'aa I/G Waajjira Paartii Badhaadhinaa Damee Magaalaa Sulultaa",
         role: "I/G Ijaarsa Paartii Badhaadhinaa Damee KMSulultaa ",
         message:
           " ",
