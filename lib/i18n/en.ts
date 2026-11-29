@@ -143,7 +143,7 @@ const en = {
               "We work together with our community to improve digital transformation.",
           },
           {
-            name: "Mr Tesfa Fekadu Head of Communication Office, Sululta Sub-City",
+            name: "Mr Tesfa Fekadu Head of Education Office, Sululta Sub-City, Aba Gada Wereda",
             role: " Head of Education Office, Sululta Sub-City, Aba Gada Wereda",
             message: "",
           },
